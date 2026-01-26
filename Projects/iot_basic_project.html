@@ -11,7 +11,7 @@
     <header>
         <div class="container">
             <h1>IoT Project</h1>
-            <p>WiFi-based ESP32 project for real-time LDR sensor monitoring and servo motor control through a web interface.</p>
+            <p>An ESP32-Based Secure Access Control System with Keypad and Web Interface.</p>
         </div>
     </header>
 
@@ -19,26 +19,56 @@
         <div class="container">
             <h2>Project Description</h2>
             <p>
-                In this project, I used the ESP32 to create a WiFi-based system that interacts with both an LDR sensor and a servo motor. 
-                The LDR sensor reads light intensity values, while the servo motor angle can be adjusted via a web interface. 
-                Through a simple web server hosted on the ESP32, the user can toggle a LED, read sensor data and control the servo's 
-                position in real-time.
+                This project presents the design and implementation of a Smart Lock System based on the ESP32 microcontroller, 
+                combining embedded systems, user interaction, and wireless connectivity. The system provides secure access control 
+                through a keypad-based authentication mechanism, supported by non-volatile password storage using EEPROM to ensure 
+                persistence across power cycles. A 16×2 I2C LCD offers real-time system feedback, while visual and audio indicators 
+                (LED and buzzer) enhance user experience and security awareness. In addition to local control, the ESP32 operates as a 
+                Wi-Fi Access Point hosting a web-based interface that allows remote monitoring and key input via any browser-enabled 
+                device. The system supports password verification, secure password change functionality, and automatic re-locking 
+                using non-blocking timing techniques, demonstrating effective use of multitasking concepts and peripheral integration 
+                on the ESP32 platform.
             </p>
-            <p>
-                This project demonstrates a practical application of IoT principles, showcasing how embedded systems can collect data 
-                and interact with the physical world through remote web interfaces. It is a valuable project as it 
-                highlights my ability to integrate hardware (sensors, actuators) with software (WiFi, web server) using HTML, CSS, 
-                JavaScript, and Arduino programming.
-            </p>
+            <h4>Technical Overview</h4>
+                <ul>
+                    <li>
+                        <b>ESP32-Based Embedded Control:</b> 
+                        The system is implemented using the ESP32 microcontroller, utilizing its GPIO capabilities, integrated Wi-Fi module, and processing power to manage authentication logic and peripheral control.
+                    </li>
+                    <li>
+                        <b>Secure Authentication & Password Management:</b> 
+                        Access is controlled via a keypad-based PIN system with support for password verification, secure password change, and non-volatile storage using EEPROM.
+                    </li>
+                    <li>
+                        <b>User Interface & Feedback System: </b> 
+                        A 16×2 I2C LCD provides real-time system messages and masked input display, complemented by LED and buzzer feedback for lock status and user actions.
+                    </li>
+                    <li><b>Wireless Connectivity & Web Interface: </b>
+                        The ESP32 operates as a Wi-Fi Access Point hosting a web server that enables remote monitoring and control through a browser-based virtual keypad.
+                    </li>
+                    <li><b>Integrated Local and Remote Input Handling: </b>
+                        Physical keypad inputs and web-based commands are processed through a unified control logic, ensuring consistent system behavior across multiple access methods.
+                    </li>
+                </ul>
+                <br>
+                <p>The implementation of this Smart Lock System is significant as it demonstrates the practical integration of 
+                    embedded systems, security concepts, and IoT technologies within a real-world application. Through this project, 
+                    I gained hands-on experience in designing a complete access control solution, combining hardware peripherals, 
+                    non-volatile memory management, and wireless communication on the ESP32 platform. The project reflects my ability 
+                    to develop reliable, user-oriented systems with both local and remote interfaces, emphasizing secure authentication, 
+                    system robustness, and scalability. It also showcases my proficiency in structuring embedded software, handling 
+                    real-time inputs, and deploying standalone networked systems, making it a strong representation of my technical 
+                    skills in embedded systems and IoT development.
+                </p>
             <h3>Project Image</h3>
-            <img src="../images/ESP32-img_1.jpeg" alt="ESP32 and its connections" class="project-image">
+            <img src="../images/IoT_project_web_interface_screenshot.png" alt="ESP32 and its connections" class="project-image">
+            <cite class="img_desc_citation">Keypad Web Interface for Smartlock System</cite>
+
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <a href="https://github.com/JM-user-555/IoT_project_1.git" target="_blank" class="github-link">Check out the project on my GitHub Account</a>
-            <br>
             <a id="back_to_portfolio" href="../index.html">Back to Portfolio</a>
         </div>
     </footer>
