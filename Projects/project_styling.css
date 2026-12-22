@@ -565,3 +565,90 @@ a:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* =========================================================
+   RESPONSIVE IMAGES AND VIDEOS
+========================================================= */
+
+/* All images */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Project screenshots */
+.project-image {
+    display: block;
+    width: 100%;
+    max-width: 950px;
+    height: auto;
+    margin: 35px auto 12px;
+    object-fit: contain;
+}
+
+/* Videos */
+video {
+    display: block;
+    width: 100%;
+    max-width: 950px;
+    height: auto;
+    margin: 35px auto;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+/* YouTube videos and embedded content */
+iframe {
+    display: block;
+    max-width: 100%;
+    border: none;
+}
+
+/* Responsive video container */
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 950px;
+    margin: 35px auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.video-container iframe,
+.video-container video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    object-fit: contain;
+}
+
+/* Mobile adjustments */
+@media (max-width: 650px) {
+
+    .project-image {
+        width: 100%;
+        margin: 25px auto 10px;
+        border-radius: 8px;
+    }
+
+    video {
+        width: 100%;
+        margin: 25px auto;
+        border-radius: 8px;
+    }
+
+    iframe {
+        width: 100%;
+    }
+
+    .video-container {
+        margin: 25px auto;
+        border-radius: 8px;
+    }
+}
